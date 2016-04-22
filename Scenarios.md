@@ -9,7 +9,7 @@ Edmund wants to log out, so he clicks on “profile” which is located in the r
 ### **Register:**
 Edmund visits the site for the first time and wants to take part of the posts and topics on the blog. He presses the “Register” button to register and have to enter his username, password, email and other general information. When finished, Edmund will be thrown back to the “main” home site. A email verification will be sent to his email inbox, including some agreements, information and to simply verify if the person is not a bot.
 
-# **Posting/topics**
+# **Posting/topics Admin**
 
 thread = main post
 post = post from users
@@ -41,6 +41,11 @@ Björlund wants to support the thread maker/thread so he wants to press the like
 ### **Read thread:**
 Because the blog is made as structured as possible. Björlund has to press the light blue "Read thread" button below the thread. Then he will be sent to the thread in a new page.
 
-### **:**
+# **Nav bar**
 
-### **:**
+### **Category:**
+Björlund is particularly interested in the tourney events at Norway Oslo. So he checks the navigation bar and sees the "Category" tab. He hovers over it and a scrollable oblong rectangle appears below the "Category" tab. He scrolls down until he sees the box with "Oslo Norway" and presses it. The main page is then updated so that only the threads that are categorized with "Oslo Norway" shows up. No other threads, the threads are also placed in the same way as the originally main blog page.
+
+### **About:**
+
+### **Ask a question!:**

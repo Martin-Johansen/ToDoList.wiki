@@ -46,6 +46,8 @@ Because the blog is made as structured as possible. Björlund has to press the l
 ### **Category:**
 Björlund is particularly interested in the tourney events at Norway Oslo. So he checks the navigation bar and sees the "Category" tab. He hovers over it and a scrollable oblong rectangle appears below the "Category" tab. He scrolls down until he sees the box with "Oslo Norway" and presses it. The main page is then updated so that only the threads that are categorized with "Oslo Norway" shows up. No other threads, the threads are also placed in the same way as the originally main blog page.
 
-### **About:**
+### **Contact information:**
+Björlund goes into the "About" tab in the nav bar. Scrolls down and sees some personal information
+
 
 ### **Ask a question!:**

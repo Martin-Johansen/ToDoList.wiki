@@ -27,7 +27,19 @@ Fiora made some mistakes in her thread that she would like to change without bei
 ### **Rewrite thread:**
 Fiora don’t want to edit the whole thread because she doesn’t need to access any special features more than just changing some spelling mistakes. So to the left of “edit” below the thread there is a highlighted “rewrite” text which she clicks. Then the thread is suddenly rewriteable, but without any special feature. She can put the mouse cursor anywhere in the text and edit it.
 
+#  **The visitor**
+
 ### **Comment on thread:**
-Björlund is a out
+Björlund wants to interact with the people on the blog, so he decides to comment on a thread he is very interested in. First time he visited, he commented by pressing the comment button that is on the right side of the main thread. Then he is sent down (scrolled automatically down) to the current threads comment section. There he have an option to "Comment" or just read the comments. Next time he realized that there was a comment button right below the "thread,post" on the main blog page. He then gets sent into the main page for the thread and automatically scrolled down to the comment section.
 
 ### **Subscribe on blog:**
+
+### **Like:**
+Björlund wants to support the thread maker/thread so he wants to press the like button. He sees that the like button is right below the thread on the main blog page to the right of the comment button. At a later time he realized that there was a like button inside of the main thread on the right side, below the comment button.
+
+### **Read thread:**
+Because the blog is made as structured as possible. Björlund has to press the light blue "Read thread" button below the thread. Then he will be sent to the thread in a new page.
+
+### **:**
+
+### **:**

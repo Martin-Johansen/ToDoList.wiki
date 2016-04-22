@@ -9,7 +9,7 @@ Edmund wants to log out, so he clicks on “profile” which is located in the r
 Register:
 Edmund visits the site for the first time and wants to take part of the posts and topics on the blog. He presses the “Register” button to register and have to enter his username, password, email and other general information. When finished, Edmund will be thrown back to the “main” home site. A email verification will be sent to his email inbox, including some agreements, information and to simply verify if the person is not a bot.
 
-Posting/topics
+# **Posting/topics**
 
 thread = main post
 post = post from users

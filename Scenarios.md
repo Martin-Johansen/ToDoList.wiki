@@ -1,4 +1,4 @@
-USER ACCOUNT
+# **USER ACCOUNT**
 
 Log in:
 Edmund is pressing the picture of the lock to log in with his registered username and password which he filled in the blanc rectangles. It’s located in the right top corner.

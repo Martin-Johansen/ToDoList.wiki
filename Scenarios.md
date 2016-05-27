@@ -16,7 +16,7 @@ post = post from users
 
 ### **Create thread:** 
 Fiora wants to create her first thread for her blog, so she presses the “create a thread” button which is located below the navigation bar. She will then see a rectangular box pop up, where he will put thread title, topic, text and other features.
-He will then need to either press the big visible “submit” button or preview the thread post by pressing the smaller highlighted “preview” text.
+She will then need to either press the big visible “submit” button or preview the thread post by pressing the smaller highlighted “preview” text.
 
 ### **Remove thread:**
 Fiora is not satisfied at all with her post. Above the comment section and below the post there are a “remove” highlighted text which she clicks on. Shen then gets put back to the home “main” page with a refreshed aborted post.
@@ -51,3 +51,4 @@ Björlund goes into the "About" tab in the nav bar. Scrolls down and sees some p
 
 
 ### **Ask a question!:**
+Björlund simply wants to ask a very fast question to the hosts/admins of the blog. So he decides to press the "Ask a question" button to the far right on the navigation bar. Then he gets to a new page where there is a comment field that he can put in his text in the message bo. Then the message will show publicly on the page for everyone and the admins will answer in short.

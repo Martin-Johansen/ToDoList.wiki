@@ -49,6 +49,9 @@ Because the blog is made as structured as possible. Björlund has to press the l
 
 # **Nav bar**
 
+### **Blogg:**
+Björlund is not in the main blog page, but he went into "ask a question". No we wants to quickly get to the main page without needing to refresh the page. So he presses the "Blog" button in the top left of the navigation bar which puts him back to the front main blog page.
+
 ### **Category:**
 Björlund is particularly interested in the tourney events at Norway Oslo. So he checks the navigation bar and sees the "Category" tab. He hovers over it and a scrollable oblong rectangle appears below the "Category" tab. He scrolls down until he sees the box with "Oslo Norway" and presses it. The main page is then updated so that only the threads that are categorized with "Oslo Norway" shows up. No other threads, the threads are also placed in the same way as the originally main blog page.
 

@@ -1,25 +1,31 @@
 # **USER ACCOUNT**
 
 ### **Log in:**
-Edmund is pressing the picture of the lock to log in with his registered username and password which he filled in the blanc rectangles. It’s located in the right top corner.
+Edmund is pressing the picture of the lock to log in with his registered username and password which he filled in the blanc rectangles to the left of the lock. It’s located in the left top corner.
 
 ### **Log out:**
-Edmund wants to log out, so he clicks on “profile” which is located in the right top corner. Then a drop down menu will appear and at the bottom of the menu there will be a “log out” option. He presses the highlighted “log out” button to sign out of his account. 
+Edmund wants to log out, so he clicks on the “profile” text which is located in the left top corner. Then a drop down menu will appear and at the bottom of the menu there will be a “log out” option. He presses the highlighted “log out” button to sign out of his account. 
 
 ### **Register:**
-Edmund visits the site for the first time and wants to take part of the posts and topics on the blog. He presses the “Register” button to register and have to enter his username, password, email and other general information. When finished, Edmund will be thrown back to the “main” home site. A email verification will be sent to his email inbox, including some agreements, information and to simply verify if the person is not a bot.
+Edmund visits the site for the first time and wants to take part of the posts and topics on the blog. The register button is located under the login lock/username and password fields only when the user is not loged in. He presses the “Register” button to register and gets into a new page where he have to enter his username, password, email and other general information. When finished, Edmund will be thrown back to the “main” home site. A email verification will be sent to his email inbox, including some agreements, information and to simply verify if the person is not a bot.
 
 # **Posting/topics Admin**
 
 thread = main post
 post = post from users
 
+### **Toggle associations:**
+Olav is one of the admins on the blog and by default only have the admin rank. He is also a very active commenter which gives him the "active" rank. He wants to wear both of them, so he clicks the "profile" text in the left top corner. Then a drop down list appears and there he sees "profile settings" and presses it to get to a new page. Where he get several alternatives to change password, email and last but not least there is a list of obtained ranks which he then presses the toggle button to the right of the rank. Now his new rank is enabled.
+
+### **Password/Email change:**
+Olav suspects that someone knows his account password and needs to change it. He clicks on the "profile" text in the left top corner and a drop down list appears where he can see "profile settings" and he presses it. Now he gets into a new page where it says "change password" and "change email". He writes current password and his new desired password in two different white rectangular boxes and presses submit. Now he is sent to the main page logged out and needs to log in again with new password to proceed.
+
 ### **Create thread:** 
 Fiora wants to create her first thread for her blog, so she presses the “create a thread” button which is located below the navigation bar. She will then see a rectangular box pop up, where he will put thread title, topic, text and other features.
-She will then need to either press the big visible “submit” button or preview the thread post by pressing the smaller highlighted “preview” text.
+She will then need to press the big visible “submit” button on the bottom of the box to make the new thread visible.
 
 ### **Remove thread:**
-Fiora is not satisfied at all with her post. Above the comment section and below the post there are a “remove” highlighted text which she clicks on. Shen then gets put back to the home “main” page with a refreshed aborted post.
+Fiora is not satisfied at all with her thread. Above the comment section and below the post there are a “remove” highlighted text which she clicks on. Shen then gets put back to the home “main” page with a refreshed aborted post.
 
 ### **Edit thread:**
 Fiora made some mistakes in her thread that she would like to change without being forced to remove the whole thread. Below the thread to the left of “remove” there is a highlighted “edit” button. She presses it and the exact same process as with “create post” happens. Instead of an empty text box, there is the text Fiora wrote. Submit and the thread will be refreshed.
@@ -30,10 +36,10 @@ Fiora don’t want to edit the whole thread because she doesn’t need to access
 #  **The visitor**
 
 ### **Comment on thread:**
-Björlund wants to interact with the people on the blog, so he decides to comment on a thread he is very interested in. First time he visited, he commented by pressing the comment button that is on the right side of the main thread. Then he is sent down (scrolled automatically down) to the current threads comment section. There he have an option to "Comment" or just read the comments. Next time he realized that there was a comment button right below the "thread,post" on the main blog page. He then gets sent into the main page for the thread and automatically scrolled down to the comment section.
+Björlund wants to interact with the people on the blog, so he decides to comment on a thread he is very interested in. First time he visited, he commented by pressing the comment button that is on the right side of the main thread. Then he is sent down (scrolled automatically down) to the current threads comment section. There he have an option to "Comment" or just read the comments. Next time he realized that there was a comment button right below the "thread,post" on the main blog page. He then gets sent into the main page to the thread and automatically scrolled down to the comment section.
 
 ### **Subscribe on blog:**
-When Björlund is scrolling down the blog and stumbles up on several very interesting threads, he wants to see more. Unfortunately he doesn't have the time to check the blog all the time for new threads. So he decides to subscribe to get noticed in his email on when the bloggers will make new threads. He do this by finding the subscribe button which is below the 4 first threads, there are a highly visible row (box) that cuts through the blog main site. Inside this there is a "Subscribe" button. When Björlund presses this, a rectangular box pops up and asks him for his email, name, username and other information. Björlund presses the submit button and then he is finally subscribing to the blog.
+When Björlund is scrolling down the blog and stumbles up on several very interesting threads, he wants to see more. Unfortunately he doesn't have the time to check the blog all the time for new threads. So he decides to subscribe to get noticed in his email on when the bloggers will make new threads. He do this by finding the subscribe button which is below the 4 first threads, there are a highly visible row (box) that cuts through the blog main site. Inside this there is a "Subscribe" button. When Björlund presses this, a rectangular box pops up and asks him to log in if he is not logged in, but if he is logged in it will just say "you are now subscribed". Björlund presses the ok button and then he is finally subscribing to the blog.
 
 ### **Like:**
 Björlund wants to support the thread maker/thread so he wants to press the like button. He sees that the like button is right below the thread on the main blog page to the right of the comment button. At a later time he realized that there was a like button inside of the main thread on the right side, below the comment button.
@@ -46,9 +52,9 @@ Because the blog is made as structured as possible. Björlund has to press the l
 ### **Category:**
 Björlund is particularly interested in the tourney events at Norway Oslo. So he checks the navigation bar and sees the "Category" tab. He hovers over it and a scrollable oblong rectangle appears below the "Category" tab. He scrolls down until he sees the box with "Oslo Norway" and presses it. The main page is then updated so that only the threads that are categorized with "Oslo Norway" shows up. No other threads, the threads are also placed in the same way as the originally main blog page.
 
-### **Contact information:**
-Björlund goes into the "About" tab in the nav bar. Scrolls down and sees some personal information
+### **About:**
+Björlund goes into the "About" tab in the nav bar because he wants the email adress and number of the owner to ask him some private question.
 
 
 ### **Ask a question!:**
-Björlund simply wants to ask a very fast question to the hosts/admins of the blog. So he decides to press the "Ask a question" button to the far right on the navigation bar. Then he gets to a new page where there is a comment field that he can put in his text in the message bo. Then the message will show publicly on the page for everyone and the admins will answer in short.
+Björlund simply wants to ask a very fast question to the hosts/admins of the blog. So he decides to press the "Ask a question" button to the far right on the navigation bar. Then he gets to a new page where there is a comment field that he can put his text in the message box. Then the message will show publicly on the page for everyone and the admins will answer in short.

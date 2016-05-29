@@ -1,6 +1,7 @@
 Länk till alla mockup bilder: http://imgur.com/a/sWzvZ
 
 bild 1: main blog page (not logged in)
+
 bild 2: main blog page (logged in) + hovered drop down
 bild 3: after you press "settings" under profile (profile settings)
 bild 4: after you press "read thread" in the main blog page you get to the "main thread" with comment section/like/thread

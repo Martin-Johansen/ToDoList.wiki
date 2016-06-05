@@ -1,7 +1,7 @@
 # **USER ACCOUNT**
 
 ### **Log in:**
-Edmund is pressing the picture of the lock to log in with his registered username and password which he filled in the blanc rectangles to the left of the lock. It’s located in the left top corner.
+~~Edmund is pressing the picture of the lock to log in with his registered username and password which he filled in the blanc rectangles to the left of the lock. It’s located in the left top corner.~~
 
 ### **Log out:**
 Edmund wants to log out, so he clicks on the “profile” text which is located in the left top corner. Then a drop down menu will appear and at the bottom of the menu there will be a “log out” option. He presses the highlighted “log out” button to sign out of his account. 

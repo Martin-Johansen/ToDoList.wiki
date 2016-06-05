@@ -4,6 +4,7 @@
 ~~Edmund is pressing the picture of the lock~~ to log in with his registered username and password which he filled in the blanc rectangles to the left of the lock. It’s located in the left top corner.
 
 Edit: Edmund is pressing the "log in" button below the password input box 
+
 //I changed this because now it is much easier to see the "log in" button because it's bigger and have the text on it.
 
 ### **Log out:**
@@ -11,10 +12,14 @@ Edit: Edmund is pressing the "log in" button below the password input box
 
 Edit: Edmund wants to log out, so he clicks on the "log out" button in the left top corner to log out. 
 
-//I did this because it is a lot easier to navigate to the "log out" button now, compared to before when you had to navigate through 2 steps before being able to log out, can be hard to find in the beginning.
+//I changed this because it is a lot easier to navigate to the "log out" button now, compared to before when you had to navigate through 2 steps before being able to log out, can be hard to find in the beginning.
 
 ### **Register:**
-Edmund visits the site for the first time and wants to take part of the posts and topics on the blog. The register button is located under the login lock/username and password fields only when the user is not loged in. He presses the “Register” button to register and gets into a new page where he have to enter his username, password, email and other general information. When finished, Edmund will be thrown back to the “main” home site. A email verification will be sent to his email inbox, including some agreements, information and to simply verify if the person is not a bot.
+Edmund visits the site for the first time and wants to take part of the posts and topics on the blog. The register button is located under the login lock/username and password fields only when the user is not loged in. He presses the “Register” button to register and gets into a new page where he have to enter his username, password, email and other general information. When finished, Edmund will be thrown back to the “main” home site. ~~A email verification will be sent to his email inbox, including some agreements, information and to simply verify if the person is not a bot.~~
+
+Edit: After entering all information in the fields, he will need to press the "submit" button to then be registered and sent back to the main "blog" page.
+
+//I added this step because it is mandatory of course, just forgot to say it. I also removed the email verification stuff because it is unnecessary
 
 # **Posting/topics Admin**
 

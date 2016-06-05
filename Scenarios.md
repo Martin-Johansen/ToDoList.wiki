@@ -29,8 +29,12 @@ post = post from users
 ### **Toggle associations:**
 Olav is one of the admins on the blog and by default only have the admin rank. He is also a very active commenter which gives him the "active" rank. He wants to wear both of them, so he clicks the "profile" text in the left top corner. Then a drop down list appears and there he sees "profile settings" and presses it to get to a new page. Where he get several alternatives to change password, email and last but not least there is a list of obtained ranks which he then presses the toggle button to the right of the rank. Now his new rank is enabled.
 
-### **Password/Email change:**
-Olav suspects that someone knows his account password and needs to change it. He clicks on the "profile" text in the left top corner and a drop down list appears where he can see "profile settings" and he presses it. Now he gets into a new page where it says "change password" and "change email". He writes current password and his new desired password in two different white rectangular boxes and presses submit. Now he is sent to the main page logged out and needs to log in again with new password to proceed.
+//not added yet, but it will be because it is a mandatory feature, it's my "many too many" conclusion of the database which I will need to do to score an A.
+
+~~### **Password/Email change:**
+Olav suspects that someone knows his account password and needs to change it. He clicks on the "profile" text in the left top corner and a drop down list appears where he can see "profile settings" and he presses it. Now he gets into a new page where it says "change password" and "change email". He writes current password and his new desired password in two different white rectangular boxes and presses submit. Now he is sent to the main page logged out and needs to log in again with new password to proceed.~~
+
+//I removed this because it is totally unnecessary to have a change password/email option in a blog where the probability of someone even trying to brute force passwords on a freaking blog site is too low to even consider making this option. If something really happens etc, you can just contact the administrators of the page that can easily access the database and change the characters of the password to the customer desired. Email should not be able to be changed because then people can share accounts and sell accounts etc.
 
 ### **Create thread:** 
 Fiora wants to create her first thread for her blog, so she presses the “create a thread” button which is located below the navigation bar. She will then see a rectangular box pop up, where he will put thread title, topic, text and other features.

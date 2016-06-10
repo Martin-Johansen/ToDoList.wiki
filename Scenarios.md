@@ -58,7 +58,9 @@ Edit: She will then be sent to a new page where there are 2 rectangular boxes, o
 #  **The visitor**
 
 ### **Comment on thread:**
-Björlund wants to interact with the people on the blog, so he decides to comment on a thread he is very interested in. First time he visited, he commented by pressing the comment button that is on the right side of the main thread. Then he is sent down (scrolled automatically down) to the current threads comment section. There he have an option to "Comment" or just read the comments. Next time he realized that there was a comment button right below the "thread,post" on the main blog page. He then gets sent into the main page to the thread and automatically scrolled down to the comment section.
+~~Björlund wants to interact with the people on the blog, so he decides to comment on a thread he is very interested in. First time he visited, he commented by pressing the comment button that is on the right side of the main thread. Then he is sent down (scrolled automatically down) to the current threads comment section. There he have an option to "Comment" or just read the comments. Next time he realized that there was a comment button right below the "thread,post" on the main blog page. He then gets sent into the main page to the thread and automatically scrolled down to the comment section.~~
+
+//Because the blog owners better get private messages for people that wonder stuff, rather than using a comment system.
 
 ### **Subscribe on blog:**
 ~~When Björlund is scrolling down the blog and stumbles up on several very interesting threads, he wants to see more. Unfortunately he doesn't have the time to check the blog all the time for new threads. So he decides to subscribe to get noticed in his email on when the bloggers will make new threads. He do this by finding the subscribe button which is below the 4 first threads, there are a highly visible row (box) that cuts through the blog main site. Inside this there is a "Subscribe" button. When Björlund presses this, a rectangular box pops up and asks him to log in if he is not logged in, but if he is logged in it will just say "you are now subscribed". Björlund presses the ok button and then he is finally subscribing to the blog.~~
@@ -66,22 +68,31 @@ Björlund wants to interact with the people on the blog, so he decides to commen
 //I wont apply this because of the feature being completely useless as you would subscribe on the blog and not on a type of content, which makes you getting emails about every post that is getting posted. Then you could just check yourself, this feature could be added if you could subscribe on one type of content.
 
 ### **Like:**
-Björlund wants to support the thread maker/thread so he wants to press the like button. He sees that the like button is right below the thread on the main blog page to the right of the comment button. At a later time he realized that there was a like button inside of the main thread on the right side, below the comment button.
+~~Björlund wants to support the thread maker/thread so he wants to press the like button. He sees that the like button is right below the thread on the main blog page to the right of the comment button. At a later time he realized that there was a like button inside of the main thread on the right side, below the comment button.~~
 
 ### **Read thread:**
-Because the blog is made as structured as possible. Björlund has to press the light blue "Read thread" button below the thread. Then he will be sent to the thread in a new page.
+~~Because the blog is made as structured as possible. Björlund has to press the light blue "Read thread" button below the thread. Then he will be sent to the thread in a new page.~~
+
+//The posts are automatically added to the front page and can be seen directly, easier that way.
 
 # **Nav bar**
 
 ### **Blogg:**
 Björlund is not in the main blog page, but he went into "ask a question". No we wants to quickly get to the main page without needing to refresh the page. So he presses the "Blog" button in the top left of the navigation bar which puts him back to the front main blog page.
 
+### **Account**
+When Björlund is logged in, he will see a new nav bar list item "account" witch is to the left of the nav bar items. He presses it and gets into a "my account" page.
+
+//added
+
 ### **Category:**
-Björlund is particularly interested in the tourney events at Norway Oslo. So he checks the navigation bar and sees the "Category" tab. He hovers over it and a scrollable oblong rectangle appears below the "Category" tab. He scrolls down until he sees the box with "Oslo Norway" and presses it. The main page is then updated so that only the threads that are categorized with "Oslo Norway" shows up. No other threads, the threads are also placed in the same way as the originally main blog page.
+~~Björlund is particularly interested in the tourney events at Norway Oslo. So he checks the navigation bar and sees the "Category" tab. He hovers over it and a scrollable oblong rectangle appears below the "Category" tab. He scrolls down until he sees the box with "Oslo Norway" and presses it. The main page is then updated so that only the threads that are categorized with "Oslo Norway" shows up. No other threads, the threads are also placed in the same way as the originally main blog page.~~
 
 ### **About:**
 Björlund goes into the "About" tab in the nav bar because he wants the email adress and number of the owner to ask him some private question.
 
 
 ### **Ask a question!:**
-Björlund simply wants to ask a very fast question to the hosts/admins of the blog. So he decides to press the "Ask a question" button to the far right on the navigation bar. Then he gets to a new page where there is a comment field that he can put his text in the message box. Then the message will show publicly on the page for everyone and the admins will answer in short.
+~~Björlund simply wants to ask a very fast question to the hosts/admins of the blog. So he decides to press the "Ask a question" button to the far right on the navigation bar. Then he gets to a new page where there is a comment field that he can put his text in the message box. Then the message will show publicly on the page for everyone and the admins will answer in short.~~~
+
+//unneccessary

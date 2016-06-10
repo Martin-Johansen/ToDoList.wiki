@@ -1,9 +1,10 @@
 # **USER ACCOUNT**
 
 ### **Log in:**
-~~Edmund is pressing the picture of the lock~~ to log in with his registered username and password which he filled in the blanc rectangles to the left of the lock. It’s located in the left top corner.
+~~Edmund is pressing the picture of the lock~~ to log in with his registered username and password which he filled in the blanc rectangles to the left of the button. It’s located in the left top corner.
 
 Edit: Edmund is pressing the "log in" button below the password input box 
+Mobile: Edmund presses the "log in" button in the top bar middle to the left of the password box.
 
 //I changed this because now it is much easier to see the "log in" button because it's bigger and have the text on it.
 
@@ -11,6 +12,7 @@ Edit: Edmund is pressing the "log in" button below the password input box
 ~~Edmund wants to log out, so he clicks on the “profile” text which is located in the left top corner. Then a drop down menu will appear and at the bottom of the menu there will be a “log out” option. He presses the highlighted “log out” button to sign out of his account.~~ 
 
 Edit: Edmund wants to log out, so he clicks on the "log out" button in the left top corner to log out. 
+Mobile: Edmund presses the "log out" button in the middle of the top bar.
 
 //I changed this because it is a lot easier to navigate to the "log out" button now, compared to before when you had to navigate through 2 steps before being able to log out, can be hard to find in the beginning.
 
@@ -18,6 +20,7 @@ Edit: Edmund wants to log out, so he clicks on the "log out" button in the left 
 Edmund visits the site for the first time and wants to take part of the posts and topics on the blog. The register button is located under the login lock/username and password fields only when the user is not loged in. He presses the “Register” button to register and gets into a new page where he have to enter his username, password, email and other general information. When finished, Edmund will be thrown back to the “main” home site. ~~A email verification will be sent to his email inbox, including some agreements, information and to simply verify if the person is not a bot.~~
 
 Edit: After entering all information in the fields, he will need to press the "submit" button to then be registered and sent back to the main "blog" page.
+Mobile:Edmund presses the "register" link/button in the right corner of the top bar. Then he gets into the new page, fills everything in and then presses "submit". Then he is sent back to the main "blog" page.
 
 //I added this step because it is mandatory of course, just forgot to say it. I also removed the email verification stuff because it is unnecessary
 
@@ -27,9 +30,11 @@ thread = main post
 post = post from users
 
 ### **Toggle associations:**
-Olav is one of the admins on the blog and by default only have the admin rank. He is also a very active commenter which gives him the "active" rank. He wants to wear both of them, so he clicks the "profile" text in the left top corner. Then a drop down list appears and there he sees "profile settings" and presses it to get to a new page. Where he get several alternatives to change password, email and last but not least there is a list of obtained ranks which he then presses the toggle button to the right of the rank. Now his new rank is enabled.
+~~Olav is one of the admins on the blog and by default only have the admin rank. He is also a very active commenter which gives him the "active" rank. He wants to wear both of them, so he clicks the "profile" text in the left top corner. Then a drop down list appears and there he sees "profile settings" and presses it to get to a new page. Where he get several alternatives to change password, email and last but not least there is a list of obtained ranks which he then presses the toggle button to the right of the rank. Now his new rank is enabled.~~
 
-//not added yet, but it will be because it is a mandatory feature, it's my "many too many" conclusion of the database which I will need to do to score an A.
+Edit: There are 2 ranks, normal or admin and they are not able to be toggled on or off, if Olav are a moderator or admin of the page and he needs to have the priveledge of posting, he will then get the admin rank. The admin rank is obtained by people that actually aren't owners of the blog, like for example moderators. Because the admins will already get an admin account from the start.
+
+//Removed because to have a system like this gives a feeling of a forum instead, the different associations are kind of useless and have no real meaning. So I made another many too many system instead.
 
 ### **Password/Email change:**
 ~~Olav suspects that someone knows his account password and needs to change it. He clicks on the "profile" text in the left top corner and a drop down list appears where he can see "profile settings" and he presses it. Now he gets into a new page where it says "change password" and "change email". He writes current password and his new desired password in two different white rectangular boxes and presses submit. Now he is sent to the main page logged out and needs to log in again with new password to proceed.~~
@@ -37,17 +42,18 @@ Olav is one of the admins on the blog and by default only have the admin rank. H
 //I removed this because it is totally unnecessary to have a change password/email option in a blog where the probability of someone even trying to brute force passwords on a freaking blog site is too low to even consider making this option. If something really happens etc, you can just contact the administrators of the page that can easily access the database and change the characters of the password to the customer desired. Email should not be able to be changed because then people can share accounts and sell accounts etc.
 
 ### **Create thread:** 
-Fiora wants to create her first thread for her blog, so she presses the “create a thread” button which is located below the navigation bar. She will then see a rectangular box pop up, where he will put thread title, topic, text and other features.
-She will then need to press the big visible “submit” button on the bottom of the box to make the new thread visible.
+Fiora wants to create her first thread for her blog, so she presses the “create a thread” button which is located below the navigation bar. ~~She will then see a rectangular box pop up, where he will put thread title, topic, text and other features.
+She will then need to press the big visible “submit” button on the bottom of the box to make the new thread visible.~~
+
+Edit: She will then be sent to a new page where there are 2 rectangular boxes, one for the title and one for the content, she puts that in and then presses the "submit" button on the bottom of the form. She will then be sent to the main blog page with a updated page with the post.
+
+//Better to use new pages instead of javascript to make a new thread, because of compatability issues with some browsers etc.
 
 ### **Remove thread:**
-Fiora is not satisfied at all with her thread. Above the comment section and below the post there are a “remove” highlighted text which she clicks on. Shen then gets put back to the home “main” page with a refreshed aborted post.
+~~Fiora is not satisfied at all with her thread. Above the comment section and below the post there are a “remove” highlighted text which she clicks on. Shen then gets put back to the home “main” page with a refreshed aborted post.~~
 
 ### **Edit thread:**
-Fiora made some mistakes in her thread that she would like to change without being forced to remove the whole thread. Below the thread to the left of “remove” there is a highlighted “edit” button. She presses it and the exact same process as with “create post” happens. Instead of an empty text box, there is the text Fiora wrote. Submit and the thread will be refreshed.
-
-### **Rewrite thread:**
-Fiora don’t want to edit the whole thread because she doesn’t need to access any special features more than just changing some spelling mistakes. So to the left of “edit” below the thread there is a highlighted “rewrite” text which she clicks. Then the thread is suddenly rewriteable, but without any special feature. She can put the mouse cursor anywhere in the text and edit it.
+~~Fiora made some mistakes in her thread that she would like to change without being forced to remove the whole thread. Below the thread to the left of “remove” there is a highlighted “edit” button. She presses it and the exact same process as with “create post” happens. Instead of an empty text box, there is the text Fiora wrote. Submit and the thread will be refreshed.~~
 
 #  **The visitor**
 
